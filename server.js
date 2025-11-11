@@ -1,7 +1,7 @@
 require('dotenv').config();
 const express = require('express');
 const multer = require('multer');
-const path = require('path');-
+const path = require('path');
 const cors = require('cors');
 const fs = require('fs').promises;
 const { GoogleGenerativeAI } = require('@google/generative-ai');
